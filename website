@@ -1,0 +1,633 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Child Labour in the Fashion Industry | Grade 12 Religion CPT</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      scroll-behavior:smooth;
+    }
+
+    body{
+      font-family:'Poppins', sans-serif;
+      background:#f4f4f4;
+      color:#1f1f1f;
+      line-height:1.8;
+    }
+
+    header{
+      height:100vh;
+      background:
+      linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)),
+      url('https://images.unsplash.com/photo-1521572267360-ee0c2909d518?q=80&w=1600&auto=format&fit=crop');
+      background-size:cover;
+      background-position:center;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      text-align:center;
+      padding:2rem;
+      color:white;
+    }
+
+    .hero{
+      max-width:900px;
+    }
+
+    .hero h1{
+      font-size:4rem;
+      margin-bottom:1rem;
+    }
+
+    .hero p{
+      font-size:1.3rem;
+      color:#f1f1f1;
+      margin-bottom:2rem;
+    }
+
+    .btn{
+      text-decoration:none;
+      background:#d62828;
+      color:white;
+      padding:14px 28px;
+      border-radius:40px;
+      font-weight:600;
+      transition:0.3s ease;
+    }
+
+    .btn:hover{
+      background:#a4161a;
+      transform:scale(1.05);
+    }
+
+    nav{
+      position:sticky;
+      top:0;
+      background:#111;
+      padding:1rem;
+      display:flex;
+      justify-content:center;
+      gap:2rem;
+      z-index:1000;
+      flex-wrap:wrap;
+    }
+
+    nav a{
+      color:white;
+      text-decoration:none;
+      transition:0.3s;
+      font-weight:500;
+    }
+
+    nav a:hover{
+      color:#ff595e;
+    }
+
+    section{
+      padding:6rem 10%;
+    }
+
+    .section-title{
+      text-align:center;
+      font-size:2.7rem;
+      margin-bottom:3rem;
+      color:#d62828;
+    }
+
+    .content-box{
+      background:white;
+      padding:2rem;
+      border-radius:18px;
+      margin-bottom:2rem;
+      box-shadow:0 10px 30px rgba(0,0,0,0.08);
+    }
+
+    .content-box h3{
+      margin-bottom:1rem;
+      color:#222;
+    }
+
+    .highlight{
+      color:#d62828;
+      font-weight:600;
+    }
+
+    .quote{
+      border-left:5px solid #d62828;
+      padding-left:1rem;
+      margin:1.5rem 0;
+      color:#555;
+      font-style:italic;
+    }
+
+    .grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+      gap:2rem;
+    }
+
+    ul{
+      padding-left:1.2rem;
+    }
+
+    footer{
+      background:#111;
+      color:white;
+      text-align:center;
+      padding:2rem;
+      margin-top:4rem;
+    }
+
+    .sources a{
+      color:#d62828;
+      text-decoration:none;
+      word-break:break-word;
+    }
+
+    .sources a:hover{
+      text-decoration:underline;
+    }
+
+    @media(max-width:768px){
+
+      .hero h1{
+        font-size:2.8rem;
+      }
+
+      section{
+        padding:4rem 7%;
+      }
+    }
+
+  </style>
+</head>
+
+<body>
+
+<header>
+
+  <div class="hero">
+    <h1>Child Labour in the Fashion Industry</h1>
+
+    <p>
+      Exploring how consumerism, morality, Catholic teachings,
+      and human freedom connect to the exploitation of children
+      within the global fashion industry.
+    </p>
+
+    <a href="#issue" class="btn">Explore the Issue</a>
+  </div>
+
+</header>
+
+<nav>
+  <a href="#issue">Issue</a>
+  <a href="#question">Guiding Question</a>
+  <a href="#challenges">Challenges</a>
+  <a href="#chapter1">Chapter 1</a>
+  <a href="#chapter2">Chapter 2</a>
+  <a href="#chapter4">Chapter 4</a>
+  <a href="#catholic">Catholic Perspective</a>
+  <a href="#sources">Sources</a>
+</nav>
+
+<section id="issue">
+
+  <h2 class="section-title">The Contemporary Issue</h2>
+
+  <div class="content-box">
+
+    <p>
+      Child labour in the fashion industry is one of the most
+      overlooked ethical issues in the modern world.
+      Millions of children globally work in dangerous factories,
+      cotton farms, and hidden workshops to produce inexpensive
+      clothing for major fashion brands.
+    </p>
+
+    <div class="quote">
+      UNICEF and the International Labour Organization estimate
+      that approximately 138 million children worldwide remain
+      involved in child labour.
+    </div>
+
+    <p>
+      Fast fashion encourages constant production at the lowest
+      possible cost. As consumers demand cheaper clothing,
+      corporations pressure suppliers to reduce labour expenses.
+      In many developing countries, this results in children
+      being exploited because they are inexpensive,
+      vulnerable, and unlikely to resist.
+    </p>
+
+  </div>
+
+</section>
+
+<section id="question">
+
+  <h2 class="section-title">Guiding Question</h2>
+
+  <div class="content-box">
+
+    <h3>
+      To what extent does our consumer motive for cheap fashion
+      breach the human freedom of children,
+      and how can we move toward a higher moral and ethical maturity to solve this?
+    </h3>
+
+    <p>
+      This question challenges society to examine how our desire
+      for low-cost clothing contributes to exploitation.
+      It also asks how ethical awareness,
+      Catholic teachings,
+      and collective responsibility can create lasting change.
+    </p>
+
+  </div>
+
+</section>
+
+<section id="challenges">
+
+  <h2 class="section-title">Key Challenges</h2>
+
+  <div class="grid">
+
+    <div class="content-box">
+
+      <h3>The Invisible Supply Chain</h3>
+
+      <p>
+        Many brands monitor only their primary factories while
+        ignoring lower-tier suppliers.
+        Child labour often occurs in hidden workshops,
+        cotton farms,
+        and smaller production centres where inspections are rare.
+      </p>
+
+    </div>
+
+    <div class="content-box">
+
+      <h3>The Living Wage Gap</h3>
+
+      <p>
+        Companies frequently demand products at extremely low prices.
+        Factory owners reduce labour costs by exploiting children.
+        If parents earned fair wages,
+        children would be far less likely to work.
+      </p>
+
+    </div>
+
+    <div class="content-box">
+
+      <h3>Educational Displacement</h3>
+
+      <p>
+        Child labour replaces education.
+        Without schooling,
+        children remain trapped in cycles of poverty
+        and lose opportunities for literacy,
+        social mobility,
+        and future success.
+      </p>
+
+    </div>
+
+  </div>
+
+</section>
+
+<section id="chapter1">
+
+  <h2 class="section-title">
+    Chapter 1 — Ethics & Moral Philosophy
+  </h2>
+
+  <div class="content-box">
+
+    <h3>Emmanuel Levinas — “The Face of the Other”</h3>
+
+    <p>
+      Levinas believed that encountering another human being
+      creates an ethical responsibility.
+      When society sees images of children working in sweatshops,
+      their suffering demands a moral response.
+      We cannot ethically ignore their pain simply because it occurs far away.
+    </p>
+
+    <div class="quote">
+      Every child is a gift from God and possesses dignity and worth.
+    </div>
+
+    <p>
+      Consumers and corporations therefore have a responsibility
+      to protect vulnerable children rather than support systems that exploit them.
+    </p>
+
+  </div>
+
+  <div class="content-box">
+
+    <h3>Immanuel Kant — Human Dignity</h3>
+
+    <p>
+      Kant argued that humans should never be treated merely
+      as a means to an end.
+      In the fashion industry,
+      children are often viewed as cheap labour used to maximize profit.
+      This directly violates their dignity as human beings.
+    </p>
+
+    <p>
+      Ethical behaviour requires respecting people for who they are,
+      not for the financial value they provide.
+      Exploiting children to produce inexpensive clothing
+      is therefore morally wrong under Kantian ethics.
+    </p>
+
+  </div>
+
+  <div class="content-box">
+
+    <h3>Aristotle — Telos & the Supreme Good</h3>
+
+    <p>
+      Aristotle believed every person has a purpose,
+      known as a <span class="highlight">Telos</span>.
+      For children,
+      this purpose includes learning,
+      developing virtues,
+      and reaching their full potential within society.
+    </p>
+
+    <p>
+      Child labour prevents children from achieving this purpose.
+      Instead of growing intellectually and socially,
+      they are forced into unsafe labour conditions.
+      Aristotle would argue that a society allowing this exploitation
+      fails to pursue the common good.
+    </p>
+
+  </div>
+
+</section>
+
+<section id="chapter2">
+
+  <h2 class="section-title">
+    Chapter 2 — Human Freedom & Determinism
+  </h2>
+
+  <div class="content-box">
+
+    <h3>Human Freedom vs. Social Determinism</h3>
+
+    <p>
+      Determinism suggests that human behaviour is shaped by forces
+      outside individual control.
+      Many children involved in labour are victims of
+      <span class="highlight">social determinism</span>.
+      Poverty,
+      debt,
+      weak education systems,
+      and economic inequality limit their freedom.
+    </p>
+
+    <p>
+      These children are often born into situations where labour
+      seems unavoidable.
+      However,
+      Catholic teachings argue that society has the responsibility
+      and freedom to challenge unjust systems.
+      Governments,
+      corporations,
+      and consumers can all help break this cycle.
+    </p>
+
+  </div>
+
+  <div class="content-box">
+
+    <h3>The Agent & Moral Responsibility</h3>
+
+    <p>
+      Many fashion companies claim they are unaware of child labour
+      occurring within their supply chains.
+      However,
+      as the <span class="highlight">agents</span>
+      behind global production systems,
+      they remain morally responsible for the consequences of their actions.
+    </p>
+
+    <p>
+      By demanding extremely low production costs,
+      companies create pressure that encourages exploitative labour practices.
+      Even if child labour was not directly intended,
+      it becomes a foreseeable outcome of the system they support.
+    </p>
+
+  </div>
+
+</section>
+
+<section id="chapter4">
+
+  <h2 class="section-title">
+    Chapter 4 — Covenant, Sin & Relationships
+  </h2>
+
+  <div class="content-box">
+
+    <h3>Covenant Relationships</h3>
+
+    <p>
+      A covenant relationship is based on trust,
+      responsibility,
+      justice,
+      and care for others.
+      Christianity teaches that humans are called
+      to live in loving relationships with God and with one another.
+    </p>
+
+    <p>
+      Child labour breaks this covenant because vulnerable children
+      are exploited instead of protected.
+      The fashion industry often places profit above compassion,
+      justice,
+      and human dignity.
+    </p>
+
+  </div>
+
+  <div class="content-box">
+
+    <h3>Child Labour as a Social Sin</h3>
+
+    <p>
+      The Catholic Church would consider child labour
+      a <span class="highlight">social sin</span>
+      because it is embedded within systems and structures
+      that harm vulnerable people.
+    </p>
+
+    <p>
+      This issue is not only caused by factory owners,
+      but also by corporations,
+      governments,
+      and consumers who continue supporting exploitative systems.
+      Child labour violates the dignity of the human person
+      and damages the common good.
+    </p>
+
+  </div>
+
+</section>
+
+<section id="catholic">
+
+  <h2 class="section-title">Catholic Perspective</h2>
+
+  <div class="content-box">
+
+    <p>
+      Catholic social teaching strongly opposes child labour
+      because it violates human dignity and moral responsibility.
+      The Church teaches that every person is created
+      in the image of God
+      and deserves safety,
+      respect,
+      and opportunity.
+    </p>
+
+    <p>
+      The exploitation of children reflects larger issues
+      such as greed,
+      materialism,
+      and consumerism.
+      A society that prospers from the suffering
+      of vulnerable people cannot truly achieve justice.
+    </p>
+
+    <p>
+      Catholics are called to act with solidarity and compassion.
+      This includes supporting ethical brands,
+      advocating for fair labour laws,
+      and recognizing that exploited children are part of the human family.
+    </p>
+
+    <div class="quote">
+      “Whatever you did for one of the least of these brothers and sisters of mine,
+      you did for me.” — Matthew 25:40
+    </div>
+
+  </div>
+
+</section>
+
+<section id="conclusion">
+
+  <h2 class="section-title">Conclusion</h2>
+
+  <div class="content-box">
+
+    <p>
+      Child labour in the fashion industry is not only an economic issue —
+      it is a moral crisis.
+      The demand for cheap clothing often comes
+      at the expense of children's freedom,
+      dignity,
+      education,
+      and safety.
+    </p>
+
+    <p>
+      Through ethical theories,
+      Catholic teachings,
+      and discussions surrounding human freedom,
+      society can better understand its responsibility
+      to respond to injustice.
+    </p>
+
+    <p>
+      True moral maturity requires more than awareness.
+      It requires action,
+      compassion,
+      and the willingness to place human dignity above profit.
+    </p>
+
+  </div>
+
+</section>
+
+<section id="sources">
+
+  <h2 class="section-title">Sources</h2>
+
+  <div class="content-box sources">
+
+    <ul>
+
+      <li>
+        UNICEF & International Labour Organization:
+        <br>
+        <a href="https://www.unicef.org/press-releases/despite-progress-child-labour-still-affects-138-million-children-globally-ilo-unicef" target="_blank">
+          https://www.unicef.org/press-releases/despite-progress-child-labour-still-affects-138-million-children-globally-ilo-unicef
+        </a>
+      </li>
+
+      <br>
+
+      <li>
+        Walk Free:
+        <br>
+        <a href="https://www.walkfree.org/news/2024/how-brands-and-consumers-can-fight-modern-slavery-and-child-labour-in-fashion/" target="_blank">
+          https://www.walkfree.org/news/2024/how-brands-and-consumers-can-fight-modern-slavery-and-child-labour-in-fashion/
+        </a>
+      </li>
+
+      <br>
+
+      <li>
+        OECD Report:
+        <br>
+        <a href="https://www.oecd.org/content/dam/oecd/en/publications/reports/2019/11/child-labour_07b38f93/f6883e26-en.pdf" target="_blank">
+          https://www.oecd.org/content/dam/oecd/en/publications/reports/2019/11/child-labour_07b38f93/f6883e26-en.pdf
+        </a>
+      </li>
+
+      <br>
+
+      <li>
+        Catholic Church on Child Labour:
+        <br>
+        <a href="https://about-child-labour.weebly.com/catholic-church-on-child-labour.html" target="_blank">
+          https://about-child-labour.weebly.com/catholic-church-on-child-labour.html
+        </a>
+      </li>
+
+    </ul>
+
+  </div>
+
+</section>
+
+<footer>
+
+  <p>Grade 12 Religion CPT — Contemporary Ethical Issues Project</p>
+
+  <p>Topic: Child Labour in the Fashion Industry</p>
+
+</footer>
+
+</body>
+</html>
